@@ -1,0 +1,16 @@
+Jan 18 00:13:55.027 HYPERVISOR: Release 0.2.17-x86/Windows (tag 2017072410)
+Jan 18 00:13:55.027 HYPERVISOR: Started on IP = localhost, TCP port = 54103.
+Jan 18 00:13:55.065 HYPERVISOR: exec_cmd: hypervisor version 
+Jan 18 00:13:55.066 HYPERVISOR: exec_cmd: hypervisor working_dir C:\Users\ritar\OneDrive\Ambiente de Trabalho\Aulas 24-25\Redes de computadores\Projeto\Projeto_RC1\project-files\dynamips 
+Jan 18 00:13:55.071 GENERAL: working_dir=C:\Users\ritar\OneDrive\Ambiente de Trabalho\Aulas 24-25\Redes de computadores\Projeto\Projeto_RC1\project-files\dynamips
+Jan 18 00:13:55.072 HYPERVISOR: exec_cmd: ethsw create Switch1 
+Jan 18 00:13:57.210 HYPERVISOR: exec_cmd: nio create_udp udp-74f104c3-3f4d-40cd-aa5a-ca8636de8d9a 10001 127.0.0.1 10000 
+Jan 18 00:13:57.210 HYPERVISOR: exec_cmd: ethsw add_nio Switch1 udp-74f104c3-3f4d-40cd-aa5a-ca8636de8d9a 
+Jan 18 00:13:57.239 HYPERVISOR: exec_cmd: ethsw set_access_port Switch1 udp-74f104c3-3f4d-40cd-aa5a-ca8636de8d9a 1 
+Jan 18 00:13:57.606 HYPERVISOR: exec_cmd: nio create_udp udp-5becdab6-2342-4277-a5e4-77f686628fb9 10010 127.0.0.1 10011 
+Jan 18 00:13:57.608 HYPERVISOR: exec_cmd: ethsw add_nio Switch1 udp-5becdab6-2342-4277-a5e4-77f686628fb9 
+Jan 18 00:13:57.611 HYPERVISOR: exec_cmd: ethsw set_access_port Switch1 udp-5becdab6-2342-4277-a5e4-77f686628fb9 1 
+Jan 18 00:14:18.380 HYPERVISOR: exec_cmd: ethsw delete Switch1 
+Jan 18 00:14:18.438 HYPERVISOR: exec_cmd: hypervisor stop 
+Jan 18 00:14:18.562 HYPERVISOR: Stopped.
+Jan 18 00:14:18.562 GENERAL: reset done.
